@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="100%" role="img" aria-label="CiteDocs Animated Hybrid RAG Pipeline">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="pglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .flow-line {
+        stroke-dasharray: 6 6;
+        animation: dashMove 1.4s linear infinite;
+      }
+      @keyframes dashMove {
+        to { stroke-dashoffset: -24; }
+      }
+      .node-title { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f8fafc; }
+      .node-sub { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 10.5px; fill: #94a3b8; }
+      .sec-label { font-family: "Segoe UI", Inter, Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <rect width="960" height="330" rx="16" fill="url(#pbg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="28" y="30" class="sec-label">END-TO-END ADAPTIVE HYBRID RAG PIPELINE</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke-width="2">
+    <!-- UI -> FastAPI -->
+    <path id="p1" d="M 155 110 L 205 110" stroke="#38bdf8" class="flow-line"/>
+    <!-- FastAPI -> Chroma & BM25 -->
+    <path id="p2" d="M 335 95 C 365 95, 365 72, 395 72" stroke="#818cf8" class="flow-line"/>
+    <path id="p3" d="M 335 125 C 365 125, 365 148, 395 148" stroke="#34d399" class="flow-line"/>
+    <!-- Chroma & BM25 -> RRF -->
+    <path id="p4" d="M 545 72 C 570 72, 570 95, 595 95" stroke="#818cf8" class="flow-line"/>
+    <path id="p5" d="M 545 148 C 570 148, 570 125, 595 125" stroke="#34d399" class="flow-line"/>
+    <!-- RRF -> FlashRank -->
+    <path id="p6" d="M 715 110 L 755 110" stroke="#f59e0b" class="flow-line"/>
+    <!-- FlashRank -> Ollama down -->
+    <path id="p7" d="M 845 150 L 845 198" stroke="#34d399" class="flow-line"/>
+    <!-- Ollama -> Verified Citations -->
+    <path id="p8" d="M 755 245 L 615 245" stroke="#38bdf8" class="flow-line"/>
+    <!-- FastAPI -> Adaptive General Fallback -->
+    <path id="p9" d="M 270 150 L 270 245 L 395 245" stroke="#a78bfa" class="flow-line" opacity="0.8"/>
+  </g>
+
+  <!-- Animated moving data dots -->
+  <circle r="4" fill="#38bdf8" filter="url(#pglow)">
+    <animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#818cf8" filter="url(#pglow)">
+    <animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#34d399" filter="url(#pglow)">
+    <animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#f59e0b" filter="url(#pglow)">
+    <animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#34d399" filter="url(#pglow)">
+    <animateMotion dur="1.3s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#38bdf8" filter="url(#pglow)">
+    <animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion>
+  </circle>
+
+  <!-- Node 1: Streamlit UI -->
+  <g transform="translate(25, 70)">
+    <rect width="130" height="80" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="65" y="34" text-anchor="middle" class="node-title">Streamlit UI</text>
+    <text x="65" y="52" text-anchor="middle" class="node-sub">Chat · PDF Upload</text>
+    <text x="65" y="67" text-anchor="middle" class="node-sub">Mode · Strict Toggle</text>
+  </g>
+
+  <!-- Node 2: FastAPI + Query Rewriter -->
+  <g transform="translate(205, 70)">
+    <rect width="130" height="80" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-width="1.5"/>
+    <text x="65" y="34" text-anchor="middle" class="node-title">FastAPI Backend</text>
+    <text x="65" y="52" text-anchor="middle" class="node-sub">Lifespan · /query</text>
+    <text x="65" y="67" text-anchor="middle" class="node-sub">History Rewrite</text>
+  </g>
+
+  <!-- Node 3a: ChromaDB -->
+  <g transform="translate(395, 42)">
+    <rect width="150" height="60" rx="10" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="75" y="27" text-anchor="middle" class="node-title">ChromaDB Dense</text>
+    <text x="75" y="45" text-anchor="middle" class="node-sub">nomic-embed-text</text>
+  </g>
+
+  <!-- Node 3b: BM25 -->
+  <g transform="translate(395, 118)">
+    <rect width="150" height="60" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+    <text x="75" y="27" text-anchor="middle" class="node-title">BM25Okapi Sparse</text>
+    <text x="75" y="45" text-anchor="middle" class="node-sub">Hyphen Codes Intact</text>
+  </g>
+
+  <!-- Node 4: RRF + Gate -->
+  <g transform="translate(595, 70)">
+    <rect width="120" height="80" rx="12" fill="#0f172a" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="60" y="34" text-anchor="middle" class="node-title">RRF Fusion</text>
+    <text x="60" y="52" text-anchor="middle" class="node-sub">1/(60+rank) · Pool 15</text>
+    <text x="60" y="67" text-anchor="middle" class="node-sub">BM25 Rescue Gate</text>
+  </g>
+
+  <!-- Node 5: FlashRank -->
+  <g transform="translate(755, 70)">
+    <rect width="180" height="80" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="90" y="34" text-anchor="middle" class="node-title">FlashRank Reranker</text>
+    <text x="90" y="52" text-anchor="middle" class="node-sub">MiniLM-L-12 Cross-Encoder</text>
+    <text x="90" y="67" text-anchor="middle" class="node-sub">Filter &lt; 0.15 · Top-K</text>
+  </g>
+
+  <!-- Node 6: Ollama qwen2.5:3b -->
+  <g transform="translate(755, 200)">
+    <rect width="180" height="85" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+    <text x="90" y="34" text-anchor="middle" class="node-title">Ollama qwen2.5:3b</text>
+    <text x="90" y="52" text-anchor="middle" class="node-sub">Grounded Prompt (T=0.1)</text>
+    <text x="90" y="68" text-anchor="middle" class="node-sub">keep_alive = 15m</text>
+  </g>
+
+  <!-- Node 7: Verified Citations -->
+  <g transform="translate(425, 205)">
+    <rect width="190" height="78" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="95" y="32" text-anchor="middle" class="node-title">Citation Verification</text>
+    <text x="95" y="50" text-anchor="middle" class="node-sub">Normalized [file, p. X]</text>
+    <text x="95" y="65" text-anchor="middle" class="node-sub">+ retrieved_contexts</text>
+  </g>
+
+  <!-- Node 8: Adaptive Routing -->
+  <g transform="translate(180, 212)">
+    <rect width="205" height="66" rx="10" fill="#0f172a" stroke="#a78bfa" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="102.5" y="30" text-anchor="middle" class="node-title">Adaptive Router</text>
+    <text x="102.5" y="48" text-anchor="middle" class="node-sub">General Fallback or Strict Refusal</text>
+  </g>
+</svg>
