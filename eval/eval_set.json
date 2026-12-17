@@ -1,0 +1,146 @@
+[
+  {
+    "question": "What are the four core functions of the NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 5
+  },
+  {
+    "question": "What are the seven characteristics of trustworthy AI in NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "What is the purpose of the GOVERN function in NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 32
+  },
+  {
+    "question": "What is the purpose of the MAP function in NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 44
+  },
+  {
+    "question": "What is the purpose of the MEASURE function in NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 44
+  },
+  {
+    "question": "What is the purpose of the MANAGE function in NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 44
+  },
+  {
+    "question": "How does NIST AI RMF define accountability and transparency?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 4
+  },
+  {
+    "question": "What is TEVV in the NIST AI RMF?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 35
+  },
+  {
+    "question": "How does NIST AI RMF describe socio-technical systems?",
+    "answerable": true,
+    "expected_filename": "nist.ai.100-1 (1).pdf",
+    "expected_page": 14
+  },
+  {
+    "question": "What does COST02-BP02 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 952
+  },
+  {
+    "question": "What does SEC08-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 517
+  },
+  {
+    "question": "What does REL04-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 636
+  },
+  {
+    "question": "What does OPS01-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 274
+  },
+  {
+    "question": "What does PERF01-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 840
+  },
+  {
+    "question": "What does SUS01-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 1102
+  },
+  {
+    "question": "What does SEC01-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 398
+  },
+  {
+    "question": "What does REL01-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 603
+  },
+  {
+    "question": "What does COST01-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 952
+  },
+  {
+    "question": "What does OPS05-BP01 recommend in the AWS Well-Architected Framework?",
+    "answerable": true,
+    "expected_filename": "wellarchitected-framework.pdf",
+    "expected_page": 716
+  },
+  {
+    "question": "How does Python's Global Interpreter Lock (GIL) affect multithreading?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_page": null
+  },
+  {
+    "question": "What is the difference between a Kubernetes Deployment and a StatefulSet?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_page": null
+  },
+  {
+    "question": "How do you write a recursive CTE in PostgreSQL?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_page": null
+  },
+  {
+    "question": "What are the main differences between TCP and UDP?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_page": null
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2022?",
+    "answerable": false,
+    "expected_filename": null,
+    "expected_page": null
+  }
+]
