@@ -175,7 +175,7 @@ uv run python eval/run_deepeval.py
 ## Project Structure
 
 ```text
-LocalRAG/
+CiteDocs/
 ├── assets/
 │   ├── deepeval-triad.svg        # Animated DeepEval RAG Triad comparison chart
 │   ├── hero-banner.svg           # Animated hero banner
